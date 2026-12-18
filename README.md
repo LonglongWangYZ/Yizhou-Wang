@@ -1,6 +1,6 @@
 # Whole-blood gene expression in coronary artery disease
 
-**Yizhou Wang · BMIN 5030 Final Project · University of Pennsylvania · Fall 2026**
+**Yizhou Wang · BMIN 5030 Final Project**
 
 This project asks whether whole-blood gene expression differs between people with coronary artery disease (CAD) and asymptomatic controls, and whether three previously studied genes can distinguish individual cases from controls.
 
