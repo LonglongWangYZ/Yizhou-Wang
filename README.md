@@ -70,5 +70,4 @@ The small cohort makes performance estimates uncertain. Differences in blood cel
 The command regenerates `5030FINAL_YizhouWang.html`. The analysis sets the random seed to 5030 for model fitting and pathway enrichment.
 
 ## Generative AI disclosure
-
-Generative AI assisted with brainstorming, R code development and debugging, interpretation of results, drafting, and grammar and syntax checks.
+Generative AI was used to assist with brainstorming, code debugging, and grammar and syntax checking throughout this project.
